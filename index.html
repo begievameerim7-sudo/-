@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math Kids Adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="loginScreen" class="card">
+        <h1>🎮 Math Kids Adventure</h1>
+        <p>Башталгыч класстар үчүн математикалык оюн</p>
+
+        <input type="text" id="playerName" placeholder="Атыңды жаз">
+
+        <button onclick="startGame()">
+            Оюнду баштоо
+        </button>
+    </div>
+
+    <div id="gameScreen" class="card hidden">
+
+        <h2 id="welcome"></h2>
+
+        <div class="info">
+            <div>⭐ Упай: <span id="score">0</span></div>
+            <div>🏆 Деңгээл: <span id="level">1</span></div>
+            <div>⏰ Убакыт: <span id="timer">60</span></div>
+        </div>
+
+        <div id="question" class="question"></div>
+
+        <input type="number" id="answer" placeholder="Жооп">
+
+        <button onclick="checkAnswer()">Жооп берүү</button>
+
+        <p id="result"></p>
+
+    </div>
+
+    <div id="finishScreen" class="card hidden">
+
+        <h1>🎉 Куттуктайбыз!</h1>
+
+        <h2 id="finalName"></h2>
+
+        <p>Жалпы упай:</p>
+
+        <h1 id="finalScore"></h1>
+
+        <button onclick="location.reload()">
+            Кайра ойноо
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

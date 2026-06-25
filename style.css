@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+    }
+    
+    body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+    background:linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2,
+    #6dd5ed
+    );
+    
+    background-size:300% 300%;
+    animation:bg 10s infinite;
+    }
+    
+    @keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+    }
+    
+    .container{
+    width:90%;
+    max-width:700px;
+    }
+    
+    .card{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    }
+    
+    .hidden{
+    display:none;
+    }
+    
+    h1{
+    color:#5b4bdb;
+    margin-bottom:15px;
+    }
+    
+    input{
+    width:100%;
+    padding:15px;
+    margin:15px 0;
+    border:2px solid #ddd;
+    border-radius:12px;
+    font-size:18px;
+    }
+    
+    button{
+    padding:15px 25px;
+    border:none;
+    border-radius:12px;
+    background:#5b4bdb;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    }
+    
+    button:hover{
+    transform:scale(1.05);
+    }
+    
+    .info{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+    font-weight:bold;
+    }
+    
+    .question{
+    font-size:45px;
+    font-weight:bold;
+    margin:25px 0;
+    color:#333;
+    }
+    
+    #result{
+    margin-top:15px;
+    font-size:20px;
+    font-weight:bold;
+    }
